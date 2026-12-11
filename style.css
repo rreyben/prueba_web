@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+}
+header {
+    background-color: #174b82;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+main {
+    padding: 30px;
+}
+footer {
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+```[cite: 1]
